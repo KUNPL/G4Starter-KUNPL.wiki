@@ -2,7 +2,7 @@
 
 In this example, I tried to put the **minimum information** for simulating Geant4 and taking care of data.
 
-If you want other features such as physical cuts, sensitive detector, field, messenger etc., I will try to introduce them in later examples.
+If you want other features such as physical cuts, advanced detector definition, sensitive detector, field, messenger etc., I will try to introduce them in later examples.
 
 ###Directories
 1. **Ex1**
